@@ -1,0 +1,13 @@
+Environment,Algorithm,Reward,Regret,CTR (%)
+Stationary,Classical ε-Greedy,15593 ± 2493,1700 ± 556,77.96 ± 12.47
+Stationary,Linear ε-Greedy,16119 ± 1916,1220 ± 181,80.60 ± 9.58
+Stationary,LinUCB,17037 ± 1933,281 ± 54,85.18 ± 9.66
+Stationary,Linear TS,16286 ± 1924,1055 ± 76,81.43 ± 9.62
+Sudden shift,Classical ε-Greedy,14475 ± 1106,3185 ± 981,72.38 ± 5.53
+Sudden shift,Linear ε-Greedy,14791 ± 974,2858 ± 557,73.96 ± 4.87
+Sudden shift,LinUCB,16624 ± 1165,1019 ± 338,83.12 ± 5.83
+Sudden shift,Linear TS,15089 ± 814,2521 ± 437,75.44 ± 4.07
+Gradual drift,Classical ε-Greedy,17349 ± 1155,1906 ± 618,86.75 ± 5.78
+Gradual drift,Linear ε-Greedy,17443 ± 978,1837 ± 446,87.22 ± 4.89
+Gradual drift,LinUCB,18741 ± 826,536 ± 264,93.70 ± 4.13
+Gradual drift,Linear TS,17969 ± 845,1313 ± 301,89.85 ± 4.23

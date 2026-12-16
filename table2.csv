@@ -1,0 +1,10 @@
+Algorithm,Parameter,Value,Regret,Regret std,CTR (%)
+Linear ε-Greedy,ε,0.05,2063.2,442.3,77.92
+Linear ε-Greedy,ε,0.1,2564.7,472.8,75.51
+Linear ε-Greedy,ε,0.15 *,2858.4,556.7,73.96
+LinUCB,c,0.5,1714.6,607.0,79.63
+LinUCB,c,1 *,1018.8,338.0,83.12
+LinUCB,c,2,1209.4,376.2,82.19
+Linear TS,v,0.5,2004.4,432.9,78.05
+Linear TS,v,1 *,2521.2,436.6,75.44
+Linear TS,v,2,3829.9,506.3,68.87
