@@ -14,10 +14,10 @@ This project treats content recommendation as a contextual bandit. It implements
 |---|---|
 | `Assignment1_RF_241748.ipynb` | Executable notebook covering all tasks, with outputs |
 | `Assignment1_RF_241748.pdf` | Report: settings, results, figures, discussion, conclusions and full code |
-| `data/dataset_run0_all_environments.csv` | Generated dataset, run 0, all three environments: contexts `x1..x4`, true click probabilities `p_arm*`, potential outcomes `outcome_arm*` |
-| `data/synthetic_log_shift_run0.csv` | Synthetic log for Task 1: contexts and potential outcomes (sudden shift, run 0) |
-| `results/` | Table 1, Table 2 and the adaptation analysis as CSV |
-| `figures/` | Cumulative reward, cumulative regret, running average reward, rolling CTR, true and estimated probabilities |
+| `dataset_run0_all_environments.csv` | Generated dataset, run 0, all three environments: contexts `x1..x4`, true click probabilities `p_arm*`, potential outcomes `outcome_arm*` |
+| `synthetic_log_shift_run0.csv` | Synthetic log for Task 1: contexts and potential outcomes (sudden shift, run 0) |
+| `table1.csv`, `table2.csv`, `env_summary.csv`, `adaptation.csv`, `drift_phases.csv` | Table 1, Table 2 and the adaptation analysis |
+| `fig1`–`fig5` (.png) | Cumulative reward, cumulative regret, running average reward, rolling CTR, true and estimated probabilities |
 
 ## How to run
 ```bash
@@ -57,10 +57,10 @@ All randomness comes from the Student ID, so a re-run reproduces every number. T
 | Linear TS | v | 2 | 3829.9 | 68.87 |
 
 ### Figures
-![Cumulative regret](figures/fig2_regret.png)
-![Rolling CTR](figures/fig4_rolling.png)
+![Cumulative regret](fig2_regret.png)
+![Rolling CTR](fig4_rolling.png)
 
-The rest are in `figures/` and in the report.
+The rest are in `fig1_reward.png`, `fig3_average.png`, `fig5_probabilities.png` and in the report.
 
 ## Conclusions
 * LinUCB had the lowest regret in all three environments; its stationary CTR was 85.2%, against 78.0% for the classical baseline.
